@@ -1,0 +1,11 @@
+appliance_type,charge_size,example_refrigerants,pre_nov_15_1993_equipment,on_or_after_nov_15_1993_equipment,unit,cfr_source
+Very high-pressure appliance,Any charge,"R-13, R-23, R-503, R-508A, R-508B",0,0,inches Hg vacuum,40 CFR 82.156(a) Table 1
+High-pressure appliance,< 200 lb,"R-22, R-407A, R-407C, R-410A, R-502",0,0,inches Hg vacuum,40 CFR 82.156(a) Table 1
+High-pressure appliance,>= 200 lb,"R-22, R-407A, R-407C, R-410A, R-502",4,10,inches Hg vacuum,40 CFR 82.156(a) Table 1
+Medium-pressure appliance,< 200 lb,"R-12, R-134a, R-114, R-124, R-500",4,10,inches Hg vacuum,40 CFR 82.156(a) Table 1
+Medium-pressure appliance,>= 200 lb,"R-12, R-134a, R-114, R-124, R-500",4,15,inches Hg vacuum,40 CFR 82.156(a) Table 1
+Low-pressure appliance,Any charge,"R-11, R-123, R-113, R-245fa",25,25,mm Hg absolute,40 CFR 82.156(a) Table 1
+Small appliance (Type I - working compressor),<= 5 lb factory sealed,"R-134a, R-12, R-600a, R-290",80% (or 4 in Hg vac),90% (or 4 in Hg vac),percent or inches Hg vacuum,40 CFR 82.156(b)
+Small appliance (Type I - non-working compressor),<= 5 lb factory sealed,"R-134a, R-12, R-600a, R-290",80% (or 4 in Hg vac),80% (or 4 in Hg vac),percent or inches Hg vacuum,40 CFR 82.156(b)
+Non-major repair (high/med/very-high/low),Other than small/MVAC,All regulated,<= 0 psig,<= 0 psig,psig,40 CFR 82.156(a)(1)
+Oil change,Other than small/MVAC,All regulated,<= 5 psig,<= 5 psig,psig,40 CFR 82.156(a)(1)(iii)
